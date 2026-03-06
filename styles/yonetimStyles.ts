@@ -1,0 +1,203 @@
+import { StyleSheet, Dimensions, Platform } from 'react-native';
+
+const { width, height } = Dimensions.get('window');
+
+export const getYonetimStyles = (isDark: boolean) => StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: isDark ? '#0b0e11' : '#f0f2f5',
+    },
+    headerGradient: {
+        paddingTop: Platform.OS === 'ios' ? 50 : 40,
+        paddingBottom: 15,
+        borderBottomLeftRadius: 30,
+        borderBottomRightRadius: 30,
+        elevation: 10,
+        shadowColor: '#000',
+        shadowOpacity: 0.3,
+        shadowRadius: 15,
+    },
+    header: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingHorizontal: 20,
+        marginBottom: 15,
+    },
+    headerTitle: {
+        fontSize: 20,
+        fontWeight: '900',
+        color: '#fff',
+        letterSpacing: 1,
+    },
+    tabItem: {
+        paddingHorizontal: 18,
+        paddingVertical: 8,
+        borderRadius: 12,
+        marginRight: 10,
+        backgroundColor: 'rgba(255,255,255,0.1)',
+    },
+    tabActive: {
+        backgroundColor: '#fff',
+    },
+    tabText: {
+        fontSize: 11,
+        fontWeight: '800',
+        color: 'rgba(255,255,255,0.6)',
+    },
+    statsRow: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        marginBottom: 20,
+        gap: 10,
+    },
+    statBox: {
+        flex: 1,
+        backgroundColor: isDark ? '#1c1f26' : '#fff',
+        padding: 15,
+        borderRadius: 20,
+        alignItems: 'center',
+        elevation: 3,
+        borderWidth: 1,
+        borderColor: isDark ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
+    },
+    statVal: {
+        fontSize: 18,
+        fontWeight: '900',
+        color: '#6c5ce7',
+    },
+    statLab: {
+        fontSize: 9,
+        fontWeight: 'bold',
+        color: '#888',
+        marginTop: 3,
+    },
+    adminCard: {
+        backgroundColor: isDark ? '#1c1f26' : '#fff',
+        borderRadius: 25,
+        padding: 18,
+        marginBottom: 15,
+        elevation: 4,
+        shadowColor: '#000',
+        shadowOpacity: 0.1,
+        shadowRadius: 10,
+    },
+    userAvatar: {
+        width: 55,
+        height: 55,
+        borderRadius: 20,
+        backgroundColor: '#eee',
+    },
+    cardTitle: {
+        fontSize: 16,
+        fontWeight: 'bold',
+        color: isDark ? '#fff' : '#2d3436',
+    },
+    cardSubText: {
+        fontSize: 12,
+        color: '#888',
+        marginTop: 4,
+        lineHeight: 16,
+    },
+    actionBtn: {
+        paddingVertical: 10,
+        borderRadius: 12,
+        alignItems: 'center',
+        justifyContent: 'center',
+    },
+    btnText: {
+        color: '#fff',
+        fontSize: 10,
+        fontWeight: 'bold',
+    },
+    addBtn: {
+        backgroundColor: '#6c5ce7',
+        flexDirection: 'row',
+        padding: 15,
+        borderRadius: 20,
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginBottom: 20,
+        marginHorizontal: 20
+    },
+    addBtnText: {
+        color: '#fff',
+        fontWeight: '900',
+        marginLeft: 10,
+        fontSize: 13,
+    },
+    modalOverlay: {
+        flex: 1,
+        backgroundColor: 'rgba(0,0,0,0.8)',
+        justifyContent: 'flex-end',
+    },
+    modalContent: {
+        backgroundColor: isDark ? '#0b0e11' : '#fff',
+        borderTopLeftRadius: 40,
+        borderTopRightRadius: 40,
+        padding: 25,
+        maxHeight: height * 0.85,
+    },
+    modalHeader: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        marginBottom: 20,
+    },
+    modalTitle: {
+        fontSize: 20,
+        fontWeight: '900',
+        color: isDark ? '#fff' : '#1a1a1a',
+    },
+    inputLabel: {
+        fontSize: 12,
+        fontWeight: 'bold',
+        color: '#888',
+        marginBottom: 8,
+        marginTop: 10,
+    },
+    input: {
+        backgroundColor: isDark ? 'rgba(255,255,255,0.03)' : '#f8f9fa',
+        borderRadius: 15,
+        padding: 15,
+        color: isDark ? '#fff' : '#000',
+        borderWidth: 1,
+        borderColor: isDark ? 'rgba(255,255,255,0.1)' : '#eee',
+        marginBottom: 10,
+    },
+    switchRow: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingVertical: 10,
+    },
+    imagePicker: {
+        height: 150,
+        backgroundColor: isDark ? 'rgba(255,255,255,0.02)' : '#f8f9fa',
+        borderRadius: 20,
+        justifyContent: 'center',
+        alignItems: 'center',
+        borderWidth: 2,
+        borderColor: isDark ? 'rgba(255,255,255,0.1)' : '#ddd',
+        borderStyle: 'dashed',
+        marginBottom: 15,
+    },
+    mainSaveBtn: {
+        backgroundColor: '#2ecc71',
+        padding: 18,
+        borderRadius: 20,
+        alignItems: 'center',
+        marginTop: 20,
+    },
+    mainSaveBtnText: {
+        color: '#fff',
+        fontWeight: 'bold',
+        fontSize: 16,
+    },
+    sectionTitle: {
+        fontSize: 18,
+        fontWeight: 'bold',
+        color: isDark ? '#fff' : '#000',
+        marginBottom: 15
+    }
+});

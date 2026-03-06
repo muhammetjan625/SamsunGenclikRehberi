@@ -1,0 +1,29 @@
+name: iOS Build
+on:
+  workflow_dispatch: # Manuel başlatmak için
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 18
+
+      - name: Setup Expo
+        uses: expo/expo-github-action@v8
+        with:
+          expo-version: latest
+          eas-cache: true
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build IPA (Simulator)
+        run: npx expo export --platform ios
+        # Not: Tam imzalı IPA için sertifika gerekir, 
+        # ama bu komutla en azından kodun derlenip derlenmediğini görürüz.
